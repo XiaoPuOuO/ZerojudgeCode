@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1724745928 source:c:\users\user\desktop\code\c032\main.cpp
+	<iostream>
+	<iomanip>
+

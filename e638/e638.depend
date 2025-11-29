@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1721115686 source:c:\users\user\desktop\code\e638\main.cpp
+	<iostream>
+	<cstring>
+	"bigNumber.h"
+
+1721114702 c:\users\user\desktop\code\e638\bignumber.h
+	<vector>
+	<string>
+	<sstream>
+	<stdio.h>
+	"bigNumber.hpp"
+
+1721115019 c:\users\user\desktop\code\e638\bignumber.hpp
+

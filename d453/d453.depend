@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1725775966 source:c:\users\user\desktop\code\d453\main.cpp
+	<iostream>
+	<climits>
+	<queue>
+

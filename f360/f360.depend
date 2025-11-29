@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1721121483 source:c:\users\user\desktop\code\f360\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+

@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1721633546 source:c:\users\user\desktop\code\d669\main.cpp
+	<iostream>
+	<algorithm>
+	<cstring>
+	<cmath>
+	<vector>
+	<map>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1724050805 source:c:\users\user\desktop\code\e614\main.cpp
+	<iostream>
+	<algorithm>
+

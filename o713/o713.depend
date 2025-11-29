@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1730013967 source:c:\users\user\desktop\code\o713\main.cpp
+	<iostream>
+	<queue>
+	<cmath>
+	<cstring>
+	<algorithm>
+
